@@ -116,7 +116,7 @@ impl CratesCache {
     }
 
     fn cache_dir() -> Option<PathBuf> {
-        dirs::cache_dir()
+        dirs::cache_dir().map(|c| c.join("cargo-supply-chain"))
     }
 
     /// Re-download the list from the data dumps.
