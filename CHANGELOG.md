@@ -1,3 +1,7 @@
+## v0.3.9 (2026-12-28)
+
+ - Fixed temporary data being written to the cache directory directly instead of a subdirectory; this regressed in v0.3.5
+
 ## v0.3.8 (2026-10-15)
 
  - Fixed `cargo supply-chain update` failing after crates.io removed `gh_login` from its user CSV dump, while preserving compatibility with existing caches
